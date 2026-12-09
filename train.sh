@@ -1,4 +1,4 @@
 for i in 1 2 3 4 5 6 7 8 9 10
-do echo "step $i loss $((100-i*5))"
+do echo "step $i loss $((100-i*9))"
 sleep 3
 done >> log.txt
