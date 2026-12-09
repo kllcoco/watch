@@ -1,2 +1,6 @@
+# 训练产物
 log.txt
 *.pt
+checkpoints/
+# 密钥
+.env
