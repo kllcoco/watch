@@ -1,5 +1,5 @@
 # 假训练脚本
-lr=0.002
+lr=0.005
 commit=$(git rev-parse --short HEAD)           # 当前存档编号
 dirty=$(git status --porcelain | wc -l)        # 有几个文件改了没存档，0 = 干净
 echo "commit $commit dirty $dirty lr $lr" >> log.txt
