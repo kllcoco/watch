@@ -8,3 +8,4 @@ do echo "step $i lr $lr loss $((100-i*7))"
 sleep 1
 done >> log.txt
 # 训练结束
+lr=999
